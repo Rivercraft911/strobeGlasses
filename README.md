@@ -1,14 +1,18 @@
 # Strobe Glasses
 
-[![Assembled Strobe Glasses with both LCD lenses switching between dark and clear](assets/strobe-glasses.gif)](assets/strobe-glasses.jpg)
+[![CAD render of the glasses with both LCD lenses switching between dark and clear](assets/strobe-glasses.gif)](assets/strobe-glasses.jpg)
 
 Have you been seeing too much? Disappointed by the lack of stuttering in your reality? Introducing Strobe Glasses.
 
 Open-source strobe glasses for experimenting with visual reaction-time training.
 
-One LCD light valve slides into each side of the frame and switches between
-light and dark at an adjustable rate. The goal is a small, USB-C rechargeable
-control board that fits into a resin-printed glasses frame.
+One LCD shutter slides into each side of the printed frame. A button on the
+temple adjusts how fast the lenses switch and how long they stay dark.
+
+<a href="assets/mk1-clear.jpg"><img src="assets/mk1-clear.jpg" width="49%" alt="Assembled MK1 glasses with the workbench visible through the near lens"></a>
+<a href="assets/mk1-dark.jpg"><img src="assets/mk1-dark.jpg" width="49%" alt="The same lens darkened, with its wires running along the frame to the temple board"></a>
+
+[Watch the shutters switch on the bench](assets/mk1-demo.mp4) (2.5 seconds, flashing lenses).
 
 The MK1 PCB uses an ATtiny402, with USB-C charging and an output for each eye.
 

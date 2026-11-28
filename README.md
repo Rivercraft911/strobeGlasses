@@ -12,7 +12,14 @@ temple adjusts how fast the lenses switch and how long they stay dark.
 <a href="assets/mk1-clear.jpg"><img src="assets/mk1-clear.jpg" width="49%" alt="Assembled MK1 glasses with the workbench visible through the near lens"></a>
 <a href="assets/mk1-dark.jpg"><img src="assets/mk1-dark.jpg" width="49%" alt="The same lens darkened, with its wires running along the frame to the temple board"></a>
 
-[Watch the shutters switch on the bench](assets/mk1-demo.mp4) (2.5 seconds, flashing lenses).
+<details>
+<summary>Watch the shutters switch on the bench (2.5-second loop, flashing lenses)</summary>
+
+![A close-up of the assembled glasses switching between clear and dark on the workbench](assets/mk1-demo.webp)
+
+[Download the MP4](assets/mk1-demo.mp4?raw=1)
+
+</details>
 
 The MK1 PCB uses an ATtiny402, with USB-C charging and an output for each eye.
 
